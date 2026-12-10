@@ -1,0 +1,151 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Actioncache | Kosuke Matsushima </title> <meta name="author" content="Kosuke Matsushima"> <meta name="description" content="Personal academic website of Kosuke Matsushima (松島康祐), a graduate student at Institute of Science Tokyo. Research interests include computer architecture, AI systems, and efficient machine learning. "> <meta name="keywords" content="Kosuke Matsushima, 松島康祐, Institute of Science Tokyo, 東京科学大学, Computer Architecture, AI Systems, Efficient Machine Learning, Hardware-Software Co-Design, Processing-in-Memory, LLM, VLA"> <meta property="og:site_name" content="Kosuke Matsushima"> <meta property="og:type" content="website"> <meta property="og:title" content="Kosuke Matsushima | Actioncache"> <meta property="og:url" content="https://kosuke-matsu.github.io/news/2026-07-07-actioncache/"> <meta property="og:description" content="Personal academic website of Kosuke Matsushima (松島康祐), a graduate student at Institute of Science Tokyo. Research interests include computer architecture, AI systems, and efficient machine learning. "> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Actioncache"> <meta name="twitter:description" content="Personal academic website of Kosuke Matsushima (松島康祐), a graduate student at Institute of Science Tokyo. Research interests include computer architecture, AI systems, and efficient machine learning. "> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Kosuke Matsushima"
+        },
+        "url": "https://kosuke-matsu.github.io/news/2026-07-07-actioncache/",
+        "@type": "WebSite",
+        "description": "Personal academic website of Kosuke Matsushima (松島康祐), a graduate student at Institute of Science Tokyo. Research interests include computer architecture, AI systems, and efficient machine learning.
+",
+        "headline": "Actioncache",
+        
+        "sameAs": ["https://scholar.google.com/citations?user=S7_Gw-AAAAAJ","https://www.linkedin.com/in/kosuke-matsushima-7bb344397","https://orcid.org/0009-0006-6278-8093","https://dblp.org/pid/430/0242.html"],
+        
+        "name": "Kosuke Matsushima",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://kosuke-matsu.github.io/news/2026-07-07-actioncache/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Kosuke Matsushima </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/ja/">日本語 </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Actioncache</h1> <p class="post-meta"> Created on July 07, 2026 </p> <p class="post-tags"> <i class="fa-solid fa-calendar fa-sm"></i> 2026 </p> </header> <article class="post-content"> <div id="markdown-content"> <p>Our preprint, <a href="https://arxiv.org/abs/2607.06370" rel="external nofollow noopener" target="_blank"><strong>ActionCache: Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement</strong></a>, is now available on arXiv.</p> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Kosuke Matsushima. Powered by <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "About",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-publications",
+          title: "Publications",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-日本語",
+          title: "日本語",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/ja/";
+          },
+        },{id: "news-i-presented-our-work-accelerating-large-language-model-inference-through-dynamic-quantization-on-pim-at-swopp-2025-in-japanese",
+          title: 'I presented our work, Accelerating Large Language Model Inference through Dynamic Quantization on...',
+          description: "",
+          section: "News",},{id: "news-i-received-the-excellent-research-proposal-presentation-award-from-the-department-of-information-and-communications-engineering-institute-of-science-tokyo",
+          title: 'I received the Excellent Research Proposal Presentation Award from the Department of Information...',
+          description: "",
+          section: "News",},{id: "news-i-presented-our-paper-aqpim-breaking-the-pim-capacity-wall-for-llms-with-in-memory-activation-quantization-at-hpca-2026",
+          title: 'I presented our paper, AQPIM: Breaking the PIM Capacity Wall for LLMs with...',
+          description: "",
+          section: "News",},{id: "news-our-preprint-actioncache-training-free-acceleration-for-vision-language-action-models-with-action-caching-and-refinement-is-now-available-on-arxiv",
+          title: 'Our preprint, ActionCache: Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement,...',
+          description: "",
+          section: "News",},{id: "news-i-gave-an-invited-talk-on-aqpim-breaking-the-pim-capacity-wall-for-llms-with-in-memory-activation-quantization-https-gakkai-web-net-fit-program-web-data-html-event-tcs2-2-html-at-the-fit-2026-top-conference-session-in-japanese",
+          title: 'I gave an invited talk on [**AQPIM: Breaking the PIM Capacity Wall for...',
+          description: "",
+          section: "News",},{id: "news-our-preprint-vla-ulap-interleaving-cloud-vla-calls-with-ultra-lightweight-local-action-prediction-at-the-edge-https-arxiv-org-abs-2609-18663-is-now-available-on-arxiv",
+          title: 'Our preprint, [**VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at...',
+          description: "",
+          section: "News",},{id: "news-i-have-been-provisionally-selected-for-the-jsps-research-fellowship-dc1-for-fy2027",
+          title: 'I have been provisionally selected for the **JSPS Research Fellowship (DC1)** for FY2027....',
+          description: "",
+          section: "News",},{id: "news-our-paper-a-study-of-accelerating-flow-based-vla-inference-via-a-plug-and-play-episodic-cache-https-openreview-net-forum-id-ivragegqwu-has-been-accepted-to-the-on-device-intelligence-workshop-at-neurips-2026",
+          title: 'Our paper, [**A Study of Accelerating Flow-Based VLA Inference via a Plug-and-Play Episodic...',
+          description: "",
+          section: "News",},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6D%61%74%73%75%73%68%69%6D%61.%6B%6F%73%75%6B%65@%61%72%74%69%63.%69%69%72.%69%73%63%74.%61%63.%6A%70", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=S7_Gw-AAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/kosuke-matsushima-7bb344397", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0006-6278-8093", "_blank");
+        },
+      },{
+        id: 'social-dblp',
+        title: 'DBLP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://dblp.org/pid/430/0242.html", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

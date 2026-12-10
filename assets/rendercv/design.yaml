@@ -1,0 +1,36 @@
+design:
+  theme: classic
+
+  page:
+    size: a4
+    show_footer: false
+    show_top_note: false
+
+  colors:
+    name: rgb(36, 86, 166)
+    headline: rgb(36, 86, 166)
+    connections: rgb(36, 86, 166)
+    section_titles: rgb(36, 86, 166)
+    links: rgb(36, 86, 166)
+
+  typography:
+    alignment: left
+
+  entries:
+    date_and_location_width: 3.4cm
+
+  templates:
+    education_entry:
+      degree_column: null
+      main_column: |
+        **DEGREE**
+        INSTITUTION
+        AREA
+        SUMMARY
+        HIGHLIGHTS
+
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        AUTHORS
+        JOURNAL

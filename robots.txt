@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://kosuke-matsu.github.io/sitemap.xml
