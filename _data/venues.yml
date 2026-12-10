@@ -1,9 +1,14 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"HPCA":
+  color: "#2456a6"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"NeurIPS WS":
+  color: "#6554a0"
 
-"Vision":
-  color: "#009f36"
+"SWoPP":
+  color: "#356859"
+
+"FIT":
+  color: "#356859"
+
+"arXiv":
+  color: "#64748b"

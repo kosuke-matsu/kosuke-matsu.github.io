@@ -1,0 +1,132 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// --------------------------------------------------
+// Personal theme customization
+// --------------------------------------------------
+
+// Light mode
+:root {
+  --global-theme-color: #2456a6;
+  --global-hover-color: #193d7a;
+}
+
+// Dark mode
+html[data-theme="dark"] {
+  --global-theme-color: #93baff;
+  --global-hover-color: #c0d5ff;
+  --global-hover-text-color: #172b45;
+}
+
+// Publication venue labels
+.publications abbr.badge,
+.publications abbr.badge div {
+  color: #ffffff !important;
+  cursor: default;
+  text-decoration: none;
+}
+
+.publication-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.publication-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.publication-legend-swatch {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 0.15rem;
+}
+
+// ==================================================
+// CV layout customization
+// ==================================================
+
+// Remove unwanted list markers
+ul.list-group:has(> li.list-group-item > .row > .date-column),
+li.list-group-item:has(> .row > .date-column) {
+  list-style: none !important;
+}
+
+// Remove unwanted table borders and spacing
+.date-column table.table-cv {
+  width: 100%;
+  margin: 0 !important;
+  border-collapse: collapse;
+}
+
+.date-column table.table-cv,
+.date-column table.table-cv tbody,
+.date-column table.table-cv tr,
+.date-column table.table-cv td {
+  border: none !important;
+}
+
+.date-column table.table-cv td {
+  padding: 0 !important;
+  text-align: center;
+  vertical-align: top;
+}
+
+// Standardize date badges
+.date-column table.table-cv .badge {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 110px;
+  min-width: 110px !important;
+  padding: 5px 6px;
+  background-color: #2456a6 !important;
+  color: #ffffff !important;
+  text-align: center;
+  white-space: nowrap;
+}
+
+// Align dates and descriptions vertically
+li.list-group-item > .row:has(> .date-column) {
+  align-items: flex-start;
+}
+
+.date-column + div > h6:first-of-type {
+  margin-top: 0;
+}
