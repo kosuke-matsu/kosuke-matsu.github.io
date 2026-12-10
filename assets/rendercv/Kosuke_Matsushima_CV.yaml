@@ -12,112 +12,112 @@ cv:
       - institution: Institute of Science Tokyo
         area: Information and Communications Engineering
         degree: PhD
-        date: '2027-04'
+        date: "2027-04"
         summary: Planned enrollment.
         highlights:
-          - 'Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)'
+          - "Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)"
       - institution: Institute of Science Tokyo
         area: Information and Communications Engineering
         degree: Master's
-        start_date: '2025-04'
+        start_date: "2025-04"
         end_date: present
         highlights:
-          - 'Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)'
+          - "Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)"
       - institution: Institute of Science Tokyo (formerly Tokyo Institute of Technology)
         area: Information and Communications Engineering
         degree: BEng
-        start_date: '2021-04'
-        end_date: '2025-03'
+        start_date: "2021-04"
+        end_date: "2025-03"
         highlights:
-          - 'Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)'
+          - "Advisor: [Prof. Daichi Fujiki](https://strdb.s.isct.ac.jp/html/100003424_en.html)"
 
     Experience:
       - company: AI Computing Research Unit, Institute of Science Tokyo
         position: Research Assistant (RA)
-        start_date: '2024-04'
+        start_date: "2024-04"
         end_date: present
       - company: Toyota Motor Corporation
         position: AI Engineering Intern
-        date: '2025-09'
+        date: "2025-09"
         highlights:
           - Developed a performance evaluation environment for next-generation system-on-chip (SoC) architectures during a two-week internship.
 
     Honors and Awards:
-      - name: '[Excellent Research Proposal Presentation Award](https://educ.titech.ac.jp/ict/eng/news/2026_02/068985.html)'
-        date: '2025-12'
+      - name: "[Excellent Research Proposal Presentation Award](https://educ.titech.ac.jp/ict/eng/news/2026_02/068985.html)"
+        date: "2025-12"
         summary: Department of Information and Communications Engineering, Institute of Science Tokyo
         highlights:
           - Selected as one of six outstanding presenters through faculty voting at the 2025 Research Plan Presentation.
 
     Fellowships:
       - name: JSPS Research Fellow (DC1)
-        start_date: '2027-04'
-        end_date: '2030-03'
+        start_date: "2027-04"
+        end_date: "2030-03"
         summary: Japan Society for the Promotion of Science (JSPS). Provisionally selected for FY2027.
 
     Publications:
-      - title: 'A Study of Accelerating Flow-Based VLA Inference via a Plug-and-Play Episodic Cache'
+      - title: "A Study of Accelerating Flow-Based VLA Inference via a Plug-and-Play Episodic Cache"
         authors:
           - Ryuji Oi†
           - Hikari Otsuka†
-          - '**Kosuke Matsushima**†'
+          - "**Kosuke Matsushima**†"
           - Yuki Ichikawa
           - Masato Motomura
           - Tatsuya Kaneko
           - Daichi Fujiki
-        journal: 'On-Device Intelligence: Foundation Models under Real-World Constraints, NeurIPS 2026 Workshop (accepted; † equal contribution)'
-        date: '2026-12'
+        journal: "On-Device Intelligence: Foundation Models under Real-World Constraints, NeurIPS 2026 Workshop (accepted; † equal contribution)"
+        date: "2026-12"
         url: https://openreview.net/forum?id=IvRAGEgQwU
-      - title: 'AQPIM: Breaking the PIM Capacity Wall for LLMs with in-Memory Activation Quantization'
+      - title: "AQPIM: Breaking the PIM Capacity Wall for LLMs with in-Memory Activation Quantization"
         authors:
-          - '**Kosuke Matsushima**'
+          - "**Kosuke Matsushima**"
           - Yasuyuki Okoshi
           - Masato Motomura
           - Daichi Fujiki
         journal: IEEE International Symposium on High Performance Computer Architecture (HPCA), 2026, pp. 1–17
-        date: '2026-02'
+        date: "2026-02"
         doi: 10.1109/HPCA68181.2026.11408452
 
     Preprints:
-      - title: 'VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge'
+      - title: "VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge"
         authors:
           - Deyu Cao
           - Ryuji Oi
-          - '**Kosuke Matsushima**'
+          - "**Kosuke Matsushima**"
           - Yuxuan Pan
           - Ziheng Wang
           - Daichi Fujiki
           - Atsutake Kosuge
-        journal: 'arXiv:2609.18663'
-        date: '2026-09'
+        journal: "arXiv:2609.18663"
+        date: "2026-09"
         url: https://arxiv.org/abs/2609.18663
-      - title: 'ActionCache: Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement'
+      - title: "ActionCache: Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement"
         authors:
           - Ryuji Oi†
           - Hikari Otsuka†
-          - '**Kosuke Matsushima**†'
+          - "**Kosuke Matsushima**†"
           - Yuki Ichikawa
           - Masato Motomura
           - Tatsuya Kaneko
           - Daichi Fujiki
-        journal: 'arXiv:2607.06370 († equal contribution)'
-        date: '2026-07'
+        journal: "arXiv:2607.06370 († equal contribution)"
+        date: "2026-07"
         url: https://arxiv.org/abs/2607.06370
 
     Domestic Conference Presentations:
       - title: Efficient Large Language Model Inference Using Dynamic Quantization on PIM
         authors:
-          - '**Kosuke Matsushima**'
+          - "**Kosuke Matsushima**"
           - Yasuyuki Okoshi
           - Masato Motomura
           - Daichi Fujiki
-        journal: 'IEICE Technical Report, vol. 125, no. 142, CPSY2025-37, pp. 76–81. Presented at SWoPP 2025 (in Japanese; title translated into English).'
-        date: '2025-08'
+        journal: "IEICE Technical Report, vol. 125, no. 142, CPSY2025-37, pp. 76–81. Presented at SWoPP 2025 (in Japanese; title translated into English)."
+        date: "2025-08"
         url: https://ken.ieice.org/ken/paper/20250805wcln/
 
     Invited Talks:
-      - name: '[AQPIM: Breaking the PIM Capacity Wall for LLMs with In-Memory Activation Quantization](https://www.ipsj.or.jp/event/fit/fit2026/abstract/data/html/event/TCS2-2.html)'
-        date: '2026-09'
+      - name: "[AQPIM: Breaking the PIM Capacity Wall for LLMs with In-Memory Activation Quantization](https://www.ipsj.or.jp/event/fit/fit2026/abstract/data/html/event/TCS2-2.html)"
+        date: "2026-09"
         summary: Top Conference Session, 25th Forum on Information Technology (FIT 2026). Invited talk (in Japanese).
 
 design:
