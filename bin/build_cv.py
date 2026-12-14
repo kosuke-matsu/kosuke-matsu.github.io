@@ -188,6 +188,9 @@ def publication_groups(entries, own_name):
 
 
 def cv_entry(section, entry):
+    if "label" in entry and "details" in entry:
+        return {key: cv_text(entry[key]) for key in ("label", "details")}
+
     row = {key: str(entry[key]) for key in ("date", "start_date", "end_date") if entry.get(key)}
     for key in ("location", "summary"):
         if entry.get(key):

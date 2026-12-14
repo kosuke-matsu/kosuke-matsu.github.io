@@ -41,6 +41,16 @@ cv:
         highlights:
           - Developed a performance evaluation environment for next-generation system-on-chip (SoC) architectures during a two-week internship.
 
+    Technical Skills:
+      - label: Programming Languages
+        details: Python, C
+      - label: Machine Learning & Robotics
+        details: PyTorch, Hugging Face Transformers, LeRobot, SO-101 robotic arm
+      - label: Computer Architecture & HPC
+        details: processing-in-memory (PIM), TSUBAME4.0
+      - label: Languages
+        details: Japanese (native), English (business proficiency)
+
     Publications:
       - summary: >
           For a complete list of my publications, please see the
