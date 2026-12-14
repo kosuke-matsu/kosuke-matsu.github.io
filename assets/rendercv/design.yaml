@@ -3,6 +3,8 @@ design:
 
   page:
     size: a4
+    top_margin: 0.6in
+    bottom_margin: 0.6in
     show_footer: false
     show_top_note: false
 
